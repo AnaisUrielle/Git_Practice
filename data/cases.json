@@ -5,7 +5,7 @@
         "buggy_code": "print('2' + 2)"
     },
     {
-        "id": "case-001",
+        "id": "case-002",
         "error_type": "zero_division",
         "buggy_code": "print(10 / 0)"
     },
