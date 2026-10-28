@@ -1,0 +1,17 @@
+[
+    {
+        "id": "case-001",
+        "error_type": "type_error",
+        "buggy_code": "print('2' + 2)"
+    },
+    {
+        "id": "case-002",
+        "error_type": "zero_division",
+        "buggy_code": "print(10 / 0)"
+    },
+    {
+        "id": "case-003",
+        "error_type": "syntax_error",
+        "buggy_code": "if True print('Hello')"
+    }
+]
